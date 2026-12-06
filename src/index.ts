@@ -137,7 +137,5 @@ abstract class ScannerBase {
 
 
 export abstract class Source {
-  name(): string {
-    return 'source';
-  }
+  abstract name(): string;
 }
