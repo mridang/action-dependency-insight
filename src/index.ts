@@ -127,3 +127,9 @@ export class Scanner {
     return;
   }
 }
+
+export abstract class ScannerBase {
+  id(): number {
+    return 1;
+  }
+}
