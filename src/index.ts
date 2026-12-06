@@ -148,7 +148,6 @@ export interface ScanOptions {
 export type ScanMode = 'fast' | 'deep';
 
 export enum Severity {
-  Low = 'low',
   High = 'high',
   Critical = 'critical',
 }
