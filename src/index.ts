@@ -159,4 +159,3 @@ export function wrap<T extends object, U = string>(value: T): { value: T } {
 export default { wrap };
 
 
-export const DEFAULT_CHECKER = 'all';
