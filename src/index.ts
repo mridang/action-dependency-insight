@@ -123,7 +123,7 @@ export class Scanner {
     return [path];
   }
 
-  cache(): void {
+  protected cache(): void {
     return;
   }
 }
