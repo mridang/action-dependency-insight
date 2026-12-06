@@ -128,7 +128,7 @@ export abstract class Scanner {
   }
 }
 
-export abstract class ScannerBase {
+abstract class ScannerBase {
   id(): number {
     return 1;
   }
