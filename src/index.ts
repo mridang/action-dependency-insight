@@ -61,7 +61,7 @@ const consoleFormatter = new ConsoleFormatter();
  */
 // noinspection JSUnusedLocalSymbols
 
-export async function run(_ghCtx: Context): Promise<void> {
+export async function run(_ghCtx?: Context): Promise<void> {
   try {
     const workingDirectory = getWorkingDirectory();
     info(`Analyzing project at: ${workingDirectory}`);
