@@ -151,3 +151,7 @@ export enum Severity {
   High = 'elevated',
   Critical = 'critical',
 }
+
+export function wrap<T>(value: T): { value: T } {
+  return { value };
+}
