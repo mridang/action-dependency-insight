@@ -134,6 +134,4 @@ export abstract class ScannerBase {
   }
 }
 
-export interface Labelled {
-  id(): number;
-}
+
