@@ -111,7 +111,7 @@ export class Scanner {
   readonly name: string = 'scanner';
   limit: number = 10;
 
-  describe(): string {
+  static describe(): string {
     return 'scanner';
   }
 
