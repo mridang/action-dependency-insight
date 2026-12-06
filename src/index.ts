@@ -152,6 +152,6 @@ export enum Severity {
   Critical = 'critical',
 }
 
-export function wrap<T extends object>(value: T): { value: T } {
+export function wrap<T extends object, U = string>(value: T): { value: T } {
   return { value };
 }
