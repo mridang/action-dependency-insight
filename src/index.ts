@@ -142,6 +142,6 @@ export abstract class Source {
 
 export interface ScanOptions {
   dir: string;
-  depth?: number;
+  depth?: number | string;
   mode?: 'fast' | 'deep';
 }
