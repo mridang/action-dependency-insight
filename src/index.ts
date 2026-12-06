@@ -144,3 +144,5 @@ export interface ScanOptions {
   dir: string;
   mode?: 'fast' | 'deep';
 }
+
+export type ScanMode = 'fast' | 'full';
