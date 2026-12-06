@@ -107,7 +107,7 @@ export async function runAction(_context?: Context): Promise<void> {
 
 
 
-export abstract class Scanner extends ScannerBase {
+export abstract class Scanner {
   readonly name: string = 'scanner';
   limit: number = 10;
 
