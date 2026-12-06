@@ -106,3 +106,24 @@ export async function runAction(_context?: Context): Promise<void> {
 }
 
 
+
+export class Scanner {
+  readonly name: string = 'scanner';
+  limit: number = 10;
+
+  describe(): string {
+    return 'scanner';
+  }
+
+  static version(): string {
+    return '1';
+  }
+
+  protected collect(path: string): string[] {
+    return [path];
+  }
+
+  private cache(): void {
+    return;
+  }
+}
