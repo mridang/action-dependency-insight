@@ -155,3 +155,5 @@ export enum Severity {
 export function wrap<T extends object, U = string>(value: T): { value: T } {
   return { value };
 }
+
+export default { wrap };
