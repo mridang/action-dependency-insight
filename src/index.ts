@@ -119,7 +119,7 @@ export class Scanner {
     return '1';
   }
 
-  protected collect(path: string): string[] {
+  private collect(path: string): string[] {
     return [path];
   }
 
