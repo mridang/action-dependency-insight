@@ -115,7 +115,7 @@ export class Scanner {
     return 'scanner';
   }
 
-  static version(): string {
+  version(): string {
     return '1';
   }
 
