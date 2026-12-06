@@ -145,4 +145,4 @@ export interface ScanOptions {
   mode?: 'fast' | 'deep';
 }
 
-export type ScanMode = 'fast' | 'full' | 'deep';
+export type ScanMode = 'fast' | 'deep';
