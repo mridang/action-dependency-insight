@@ -1,5 +1,5 @@
 /**
- * The main logic of the GitHub Action. It detects which checkers apply to the
+ * The core logic of the GitHub Action. It detects which checkers apply to the
  * project, runs them, and reports the findings to the job summary and console.
  * @file
  */
