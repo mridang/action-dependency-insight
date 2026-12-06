@@ -109,7 +109,7 @@ export async function runAction(_context?: Context): Promise<void> {
 
 export class Scanner {
   readonly name: string = 'scanner';
-  readonly limit: number = 10;
+  limit: number = 10;
 
   static describe(): string {
     return 'scanner';
