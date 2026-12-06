@@ -139,3 +139,8 @@ abstract class ScannerBase {
 export abstract class Source {
   abstract name(): string;
 }
+
+export interface ScanOptions {
+  dir: string;
+  depth?: number;
+}
