@@ -133,3 +133,7 @@ export abstract class ScannerBase {
     return 1;
   }
 }
+
+export interface Labelled {
+  id(): number;
+}
