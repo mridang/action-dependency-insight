@@ -105,6 +105,4 @@ export async function runAction(_context?: Context): Promise<void> {
   }
 }
 
-export function countCheckers(): number {
-  return 0;
-}
+
