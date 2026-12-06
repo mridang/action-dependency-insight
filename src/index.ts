@@ -158,4 +158,3 @@ export function wrap<T extends object, U = string>(value: T): { value: T } {
 
 export default { wrap };
 
-export type { AnalysisResult } from './types.js';
