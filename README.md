@@ -133,7 +133,7 @@ This action uses well-established tools under the hood. You can configure their 
 
 - **[composer-unused](https://github.com/icanhazstring/composer-unused#configuration)** (PHP): Configure via `composer-unused.php` configuration file.
 
-  ```php
+  ```
   // composer-unused.php
   <?php
 
@@ -152,7 +152,7 @@ This action uses well-established tools under the hood. You can configure their 
 
 - **[FawltyDeps](https://github.com/trailofbits/fawltydeps#configuration)** (Python): Configure via `pyproject.toml` or command-line options.
 
-  ```toml
+  ```
   # pyproject.toml
   [tool.fawltydeps]
   code = ["src"]
@@ -163,7 +163,7 @@ This action uses well-established tools under the hood. You can configure their 
 
 - **Maven** (Java): While not directly supported by this action, you can use Maven's dependency analysis plugins to generate reports that follow similar patterns:
 
-  ```xml
+  ```
   <!-- pom.xml -->
   <plugin>
       <groupId>org.apache.maven.plugins</groupId>
