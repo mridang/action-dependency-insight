@@ -8,6 +8,11 @@
   "require-dev": {
     "icanhazstring/composer-unused": "^0.8"
   },
+  "config": {
+    "audit": {
+      "block-insecure": false
+    }
+  },
   "autoload": {
     "psr-4": {
       "App\\": "src/"
