@@ -17,7 +17,7 @@ describe('ComposerUnusedChecker (Docker)', () => {
 
   const dockerRunFn = async (): Promise<string> => {
     execSync(
-      `docker build --tag=${imageName} --file=${projectPath}/Dockerfile ${projectPath}`,
+      `DOCKER_BUILDKIT=0 docker build --cache-from=${imageName} --tag=${imageName} --file=${projectPath}/Dockerfile ${projectPath}`,
       { stdio: 'inherit' },
     );
 
