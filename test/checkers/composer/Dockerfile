@@ -7,9 +7,6 @@
 
 FROM composer:2
 
-# Set the working directory for all subsequent commands.
-WORKDIR /app
-
 # Copy only the dependency manifest files first for caching.
 COPY composer.json ./
 
